@@ -10,6 +10,6 @@ M.Tech (Quantum Technology) student at DIAT, Pune, with a background in statisti
 - Quantum Key Distribution
 - Quantum Computing and Quantum Algorithm
 - Quantum Machine Learning
-- Statical Analysis
+- Statistical Analysis
 - Lattice-based cryptography (`ML-KEM`, `ML-DSA`)
 

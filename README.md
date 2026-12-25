@@ -7,5 +7,9 @@ M.Tech (Quantum Technology) student at DIAT, Pune, with a background in statisti
 - **[Sanjeevani](https://github.com/Shyamal-4/sanjeevani)**: a symptom-screening chatbot from my M.Sc. Statistics dissertation, implemented as a lightweight web app with a reconstruction of the original six-model vote. Not a medical device.
 
 ### Currently exploring
+- Quantum Key Distribution
+- Quantum Computing and Quantum Algorithm
+- Quantum Machine Learning
+- Statical Analysis
 - Lattice-based cryptography (`ML-KEM`, `ML-DSA`)
-- Quantum programming and quantum machine learning
+

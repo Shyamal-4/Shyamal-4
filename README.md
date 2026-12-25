@@ -1,14 +1,11 @@
-# Hi, I'm Shyamal 👋
+# Hi, I'm Shyamal Kumar Das 👋
 
-I'm exploring **post-quantum cryptography**, **quantum computing**, and **Python** — turning foundational math and security specs into clean, runnable code.
+M.Tech (Quantum Technology) student at DIAT, Pune, with a background in statistics (B.Sc. and M.Sc., Visva-Bharati). I'm interested in **quantum AI** and **post-quantum cryptography**.
 
-### Featured Project
-- **[KYBER-Crystal](https://github.com/Shyamal-4/KYBER-Crystal)** — An educational, zero-dependency pure-Python implementation of **CRYSTALS-Kyber-512** (standardized by NIST as **ML-KEM / FIPS 203**), complete with NTT arithmetic, Module-LWE noise, FO transform implicit rejection, unit tests, and CI.
+### Projects
+- **[KYBER-Crystal](https://github.com/Shyamal-4/KYBER-Crystal)**: an educational, pure-Python implementation of **CRYSTALS-Kyber-512** (round 3, the predecessor of NIST's ML-KEM), with NTT arithmetic, the Fujisaki-Okamoto transform, unit tests and CI.
+- **[Sanjeevani](https://github.com/Shyamal-4/sanjeevani)**: a symptom-screening chatbot from my M.Sc. Statistics dissertation, rewritten as a lightweight web app with a reconstruction of the original six-model vote. Not a medical device.
 
-### Currently Exploring
-- Lattice-based & post-quantum cryptography (`ML-KEM`, `ML-DSA`)
-- Quantum programming & control frameworks
-- Building tested, well-documented Python projects
-
----
-*Always learning — feel free to check out my repos or open an issue to chat.*
+### Currently exploring
+- Lattice-based cryptography (`ML-KEM`, `ML-DSA`)
+- Quantum programming and quantum machine learning

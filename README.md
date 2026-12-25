@@ -1,10 +1,10 @@
 # Hi, I'm Shyamal Kumar Das 👋
 
-M.Tech (Quantum Technology) student at DIAT, Pune, with a background in statistics (B.Sc. and M.Sc., Visva-Bharati). I'm interested in **quantum AI** and **post-quantum cryptography**.
+M.Tech (Quantum Technology) student at DIAT, Pune, with a background in statistics (B.Sc. and M.Sc., Visva-Bharati). I'm interested in **QKD**, **Quantum Computing**,**Quantum Algorithm** ,**Quantum AI** and **Post-Quantum Cryptography**.
 
 ### Projects
 - **[KYBER-Crystal](https://github.com/Shyamal-4/KYBER-Crystal)**: an educational, pure-Python implementation of **CRYSTALS-Kyber-512** (round 3, the predecessor of NIST's ML-KEM), with NTT arithmetic, the Fujisaki-Okamoto transform, unit tests and CI.
-- **[Sanjeevani](https://github.com/Shyamal-4/sanjeevani)**: a symptom-screening chatbot from my M.Sc. Statistics dissertation, rewritten as a lightweight web app with a reconstruction of the original six-model vote. Not a medical device.
+- **[Sanjeevani](https://github.com/Shyamal-4/sanjeevani)**: a symptom-screening chatbot from my M.Sc. Statistics dissertation, implemented as a lightweight web app with a reconstruction of the original six-model vote. Not a medical device.
 
 ### Currently exploring
 - Lattice-based cryptography (`ML-KEM`, `ML-DSA`)

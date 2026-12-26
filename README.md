@@ -4,6 +4,7 @@ M.Tech (Quantum Technology) student at DIAT, Pune, with a background in statisti
 
 ### Projects
 - **[KYBER-Crystal](https://github.com/Shyamal-4/KYBER-Crystal)**: an educational, pure-Python implementation of **CRYSTALS-Kyber-512** (round 3, the predecessor of NIST's ML-KEM), with NTT arithmetic, the Fujisaki-Okamoto transform, unit tests and CI.
+- **[mlkem-cuda](https://github.com/Shyamal-4/KYBER-Crystal/tree/cuda/cuda)** (branch `cuda` of KYBER-Crystal): a batched **ML-KEM (FIPS 203)** implementation on NVIDIA GPUs with a Python API, checked against NIST test vectors on a Tesla T4.
 - **[Sanjeevani](https://github.com/Shyamal-4/sanjeevani)**: a symptom-screening chatbot from my M.Sc. Statistics dissertation, implemented as a lightweight web app with a reconstruction of the original six-model vote. Not a medical device.
 
 ### Currently exploring
